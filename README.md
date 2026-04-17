@@ -5,12 +5,13 @@ Nessa atividade, vamos dar os primeiros passos com JavaScript, praticando com a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
+- Nome: Vinicius Eduardo de Souza Matos Silva
+- Matricula: 911693
 
 ## Print do console do navegador
 
 <<  COLOQUE A IMAGEM AQUI >>
+![alt text](image.png)
 
 
 
